@@ -1,0 +1,16 @@
+{
+  "name": "tv-alpaca-webhook",
+  "version": "1.0.0",
+  "description": "TradingView to Alpaca auto-trader webhook server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "@alpacahq/alpaca-trade-api": "^3.1.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
